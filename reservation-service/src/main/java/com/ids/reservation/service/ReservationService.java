@@ -1,6 +1,6 @@
 package com.ids.reservation.service;
 
-import com.ids.reservation.kafka.HotelEvent;
+import com.ids.kafka.HotelEvent;
 import com.ids.reservation.kafka.HotelEventProducer;
 import com.ids.reservation.model.Reservation;
 import com.ids.reservation.repository.ReservationRepository;
