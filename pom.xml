@@ -33,6 +33,7 @@
     <modules>
         <module>reservation-service</module>
         <module>room-service</module>
+        <module>common</module>
         <module>api-gateway</module>
     </modules>
     <dependencies>
