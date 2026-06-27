@@ -1,0 +1,25 @@
+server:
+  port: 8080
+
+spring:
+  main:
+    web-application-type: reactive
+  cloud:
+    compatibility-verifier:
+      enable: false
+    gateway:
+      routes:
+        - id: room-service
+          uri: ${ROOM_SERVICE_URI:http://localhost:8081}
+          predicates:
+            - Path=/api/rooms/**
+        - id: reservation-service
+          uri: ${RESERVATION_SERVICE_URI:http://localhost:8082}
+          predicates:
+            - Path=/api/reservations/**
+
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html
